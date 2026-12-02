@@ -1,13 +1,13 @@
-import { useState,useEffect } from 'react';
+import { useState, } from 'react';
 import Card from '../Card'
 function Products() {
     const [product, setproduct] = useState([])
-    useEffect(()=>{
-  fetch("https://fakestoreapi.com/products")
+    
+  fetch("http://localhost:3000/products")
     .then((res) => res.json())
     .then((products) => setproduct(products));
   
-    },[])
+   
   return (
     <>
      <div style={{display:"flex",

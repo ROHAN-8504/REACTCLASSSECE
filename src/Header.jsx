@@ -1,5 +1,10 @@
 import {Link} from "react-router-dom"
 function Header() {
+  //js logic(function) where it can apply the css
+  //style
+  let dlmode=()=>{
+    document.body.classList.toggle('dl')
+  }
   return (
     <>
     <header  style={{display:"flex",
@@ -12,6 +17,7 @@ function Header() {
         <Link to={'/pricing'} ><a href="">Pricing</a></Link>
         <Link to={'/support'}><a href="">Support</a></Link>
       </nav>
+      <button    onClick={dlmode}        style={{borderRadius:"50%"}}>D/L</button>
     </header>
    
     </>
